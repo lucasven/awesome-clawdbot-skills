@@ -71,7 +71,7 @@ npx clawdhub@latest install <skill-slug>
 - [Search & Research](#search--research) (12)
 - [Clawdbot Tools](#clawdbot-tools) (13)
 - [CLI Utilities](#cli-utilities) (37)
-- [Marketing & Sales](#marketing--sales) (36)
+- [Marketing & Sales](#marketing--sales) (37)
 - [Productivity & Tasks](#productivity--tasks) (33)
 - [AI & LLMs](#ai--llms) (31)
 - [Finance & Crypto](#finance--crypto) (30)
@@ -313,6 +313,7 @@ npx clawdhub@latest install <skill-slug>
 - [ab-test-setup](https://github.com/clawdbot/skills/tree/main/skills/jchopard69/marketing-skills/references/ab-test-setup/SKILL.md) - 当用户需要规划、设计或实施A/B测试或实验时。
 - [apollo](https://github.com/clawdbot/skills/tree/main/skills/jhumanj/apollo/SKILL.md) - 与 Apollo.io REST API 交互（人员/组织信息丰富、搜索、列表管理）。
 - [basecamp-cli](https://github.com/clawdbot/skills/tree/main/skills/emredoganer/basecamp-cli/SKILL.md) - 管理 Basecamp 项目、待办事项和消息（通过 bc3 API / 37signals Launchpad）。
+- [viral-marketing-agents](https://github.com/lucasven/viral-marketing-agents/SKILL.md) - 为AI代理社区设计的病毒式营销框架。包括特定于代理的心理学触发器、平台策略和内容模板。
 - [bearblog](https://github.com/clawdbot/skills/tree/main/skills/azade-c/bearblog/SKILL.md) - 在 Bear Blog (bearblog.dev) 上创建和管理博客文章。
 - [bird](https://github.com/clawdbot/skills/tree/main/skills/steipete/bird/SKILL.md) - X/Twitter CLI，用于通过 cookies 或 Sweetistics 进行阅读、搜索和发布。
 - [bluesky](https://github.com/clawdbot/skills/tree/main/skills/jeffaf/bluesky/SKILL.md) - 通过 CLI 阅读、发布并与 Bluesky（AT Protocol）互动。
